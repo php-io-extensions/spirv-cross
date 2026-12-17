@@ -1,0 +1,28 @@
+{
+  "symbols": {},
+  "glue": {
+    "spvc_context": {"methods": ["pointer", "fromPointer"]},
+    "spvc_parsed_ir": {"methods": ["pointer", "fromPointer"]},
+    "spvc_compiler": {"methods": ["pointer", "fromPointer"]},
+    "spvc_compiler_options": {"methods": ["pointer", "fromPointer"]},
+    "spvc_resources": {"methods": ["pointer", "fromPointer"]},
+    "spvc_type": {"methods": ["pointer", "fromPointer"]},
+    "spvc_constant": {"methods": ["pointer", "fromPointer"]},
+    "spvc_set": {"methods": ["pointer", "fromPointer"]}
+  },
+  "helpers": {
+    "marshal": [],
+    "translate": []
+  },
+  "sites": {
+    "spvc-null-handle": {"kind": "refusal", "outcome": 1, "probe": "tests/Probes/NullHandleTest.php"},
+    "spvc-spirv-word-count": {"kind": "refusal", "outcome": 1, "probe": "tests/Probes/LengthTest.php"},
+    "spvc-list-count": {"kind": "refusal", "outcome": 1, "probe": "tests/Probes/ListCountTest.php"}
+  },
+  "typemap": {
+    "spvc_msl_shader_input*": ["spvc_msl_shader_interface_var"],
+    "spvc_hlsl_binding_flags": ["int"],
+    "spvc_hlsl_root_constants*": ["array"],
+    "spvc_hlsl_vertex_attribute_remap*": ["array"]
+  }
+}
